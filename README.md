@@ -1,5 +1,9 @@
 # pi-learn-stuff
 
+<p align="center">
+  <img src="images/banner.png" alt="pi-learn-stuff hero banner" width="100%">
+</p>
+
 A pi extension that adds a concise lessons block to assistant responses and provides commands for selectively persisting reusable lessons into `AGENTS.md`.
 
 ## Install
