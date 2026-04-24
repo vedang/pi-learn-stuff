@@ -9,7 +9,11 @@ A pi extension that adds a concise lessons block to assistant responses and prov
 ## Install
 
 ```bash
+# Install globally
 pi install git:github.com/vedang/pi-learn-stuff
+
+# Or install for just the current project
+pi install -l git:github.com/vedang/pi-learn-stuff
 ```
 
 ## What it provides
