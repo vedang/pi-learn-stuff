@@ -6,7 +6,8 @@
   "main": "./src/index.ts",
   "keywords": ["pi-package", "pi", "extension", "lessons", "learning"],
   "pi": {
-    "extensions": ["./src/index.ts"]
+    "extensions": ["./src/index.ts"],
+    "image": "https://raw.githubusercontent.com/vedang/pi-learn-stuff/main/images/banner.png"
   },
   "files": ["src/index.ts"],
   "scripts": {
