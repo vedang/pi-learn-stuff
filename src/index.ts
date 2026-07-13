@@ -17,7 +17,7 @@ import {
 import type {
   ExtensionAPI,
   ExtensionContext,
-} from "@mariozechner/pi-coding-agent";
+} from "@earendil-works/pi-coding-agent";
 
 const LEARN_STUFF_MODE_SENTINEL = "You are in 'learn-stuff' mode";
 const SHOW_LESSONS_COMMAND = "learn-stuff:show-lessons";
@@ -796,6 +796,8 @@ export default function learnStuff(pi: ExtensionAPI) {
     pendingModifiedPaths.add(absolutePath);
   });
 
+  // Keep agent_end: each lesson must stay paired with files modified during
+  // that low-level run, before retries or queued follow-ups start another run.
   pi.on("agent_end", async (event, ctx) => {
     const modifiedPaths = [...pendingModifiedPaths];
     pendingModifiedPaths.clear();
